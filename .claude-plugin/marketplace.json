@@ -1,0 +1,14 @@
+{
+  "name": "tino",
+  "description": "Tino, a usage mascot for Claude Code.",
+  "owner": {
+    "name": "oiurysouza"
+  },
+  "plugins": [
+    {
+      "name": "tino",
+      "source": "./plugin",
+      "description": "Tino, a mascot for Claude Code: context, 5-hour and weekly limits, how long each lasts at your pace, and alerts that learn your workflow."
+    }
+  ]
+}

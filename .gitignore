@@ -1,0 +1,8 @@
+# Bastidores de criação: ficam só na máquina do autor
+bastidores/
+# Gerados
+node_modules/
+.vitest-cache/
+.playwright-cli/
+.DS_Store
+dev/

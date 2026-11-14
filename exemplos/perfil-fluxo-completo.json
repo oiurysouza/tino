@@ -1,0 +1,13 @@
+{
+  "versao": 1,
+  "idioma": "pt-BR",
+  "pastasIgnoradas": ["/scratch-workspaces/", "/\\.claude/spares/"],
+  "fluxo": {
+    "arquivoProgresso": "PROGRESSO.md",
+    "secoes": { "estado": "Estado", "fases": "Fases", "proximo": "Próximo passo", "decisoes": "Decisões", "correcoes": "Correções" },
+    "fraseContinuidade": "Continue pelo PROGRESSO.md",
+    "agenteRevisor": "revisor-visual",
+    "ferramentaEntrega": "SendUserFile"
+  },
+  "atualizadoEm": "2026-11-13"
+}
