@@ -103,3 +103,5 @@ Claude Code with mod support (function hooks), in the desktop app or the termina
 ## Licença · License
 
 MIT. Veja · see [LICENSE](LICENSE).
+
+Maintainer: Iury Souza (@oiurysouza)
